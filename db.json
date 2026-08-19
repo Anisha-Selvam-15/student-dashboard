@@ -1,0 +1,141 @@
+{
+  "students": [
+    {
+      "fullName": "Anisha S",
+      "email": "727824TUIT015@skct.edu.in",
+      "password": "123456",
+      "role": "student",
+      "status": "approved",
+      "registerNo": "727824TUIT015"
+    }
+  ],
+  "timetableSubjects": [
+    {
+      "name": "Applied Cryptography",
+      "short": "AC",
+      "code": "23IT502",
+      "credits": 4,
+      "staff": "Dr G Edwin Prem Kumar",
+      "sem": "Sem 5"
+    },
+    {
+      "name": "Distributed Computing",
+      "short": "DC",
+      "code": "23ITC03",
+      "credits": 3,
+      "staff": "Mr A M Ratheeshkumar",
+      "sem": "Sem 5"
+    },
+    {
+      "name": "Software Testing",
+      "short": "ST",
+      "code": "23CS502",
+      "credits": 3,
+      "staff": "Mr Mouneesh",
+      "sem": "Sem 5"
+    },
+    {
+      "name": "Cloud Infrastructure and Services Management",
+      "short": "CISM",
+      "code": "23CS504",
+      "credits": 2,
+      "staff": "Mr Crown",
+      "sem": "Sem 5"
+    },
+    {
+      "name": "Application Development",
+      "short": "AD",
+      "code": "23CS503",
+      "credits": 3,
+      "staff": "Ms Gayathri",
+      "sem": "Sem 5"
+    }
+  ],
+  "timetablePeriods": [
+    {
+      "label": "1st Hour",
+      "start": "08:15",
+      "end": "09:15",
+      "isBreak": false
+    },
+    {
+      "label": "2nd Hour",
+      "start": "09:15",
+      "end": "10:15",
+      "isBreak": false
+    },
+    {
+      "label": "Break",
+      "start": "10:15",
+      "end": "10:45",
+      "isBreak": true
+    },
+    {
+      "label": "3rd Hour",
+      "start": "10:45",
+      "end": "11:45",
+      "isBreak": false
+    },
+    {
+      "label": "4th Hour",
+      "start": "11:45",
+      "end": "00:45",
+      "isBreak": false
+    },
+    {
+      "label": "Lunch",
+      "start": "00:45",
+      "end": "13:45",
+      "isBreak": true
+    },
+    {
+      "label": "5th Hour",
+      "start": "13:45",
+      "end": "14:45",
+      "isBreak": false
+    }
+  ],
+  "regularTimetable": {
+    "Day 1": {
+      "1st Hour": "Applied Cryptography",
+      "2nd Hour": "Application Development",
+      "3rd Hour": "Application Development",
+      "4th Hour": "Applied Cryptography",
+      "5th Hour": "Distributed Computing"
+    },
+    "Day 2": {
+      "1st Hour": "Software Testing",
+      "2nd Hour": "Software Testing",
+      "3rd Hour": "Cloud Infrastructure and Services Management",
+      "4th Hour": "Cloud Infrastructure and Services Management",
+      "5th Hour": "Applied Cryptography"
+    },
+    "Day 3": {
+      "1st Hour": "Application Development",
+      "2nd Hour": "Application Development",
+      "3rd Hour": "Software Testing",
+      "4th Hour": "Software Testing",
+      "5th Hour": "Distributed Computing"
+    },
+    "Day 4": {
+      "1st Hour": "Distributed Computing",
+      "2nd Hour": "Applied Cryptography",
+      "3rd Hour": "Distributed Computing",
+      "4th Hour": "Applied Cryptography",
+      "5th Hour": "Tutor Ward Meeting"
+    },
+    "Day 5": {
+      "1st Hour": "Cloud Infrastructure and Services Management",
+      "2nd Hour": "Cloud Infrastructure and Services Management",
+      "3rd Hour": "Applied Cryptography",
+      "4th Hour": "Distributed Computing",
+      "5th Hour": "Software Testing"
+    }
+  },
+  "ciaTimetable": [],
+  "semesterTimetable": [],
+  "academicRecords": [],
+  "announcements": [],
+  "currentSem": "Sem 2",
+  "attendanceSessions": []
+}
